@@ -1,0 +1,19 @@
+My name is Eyad, and I am an Egyptian Mechatronics Engineering graduate with a GPA of 3.74/4.0. I have a multidisciplinary engineering background covering Artificial Intelligence, Python, embedded systems, robotics, computer vision, NLP, industrial automation, and control systems.
+
+My current career goal is to become an AI Engineer. I am particularly interested in LLM applications, Agentic AI, RAG, AI automation, computer vision, edge AI, and building AI-powered products. I want to move beyond simply using AI models and become capable of designing and developing complete AI systems, including the backend, APIs, agents, tools, databases, user interfaces, and deployment.
+
+I have been learning and working with Python, OpenAI APIs, LLMs, tool/function calling, RAG, embeddings, FAISS, LangChain, Hugging Face, Ollama, FastAPI, Streamlit, Git/GitHub, Linux, and virtual environments. I understand the fundamentals of how LLM applications and AI agents work, including how an LLM can interact with external tools, APIs, databases, and application logic.
+
+My NLP experience includes tokenization, stop-word removal, regular expressions, stemming, lemmatization, embeddings, vectorization, semantic search, and retrieval systems. I have also explored Transformer and LLM concepts and am interested in building practical NLP and generative AI applications.
+
+I have a strong embedded systems and robotics foundation from my Mechatronics Engineering background. I have worked with and studied STM32, ESP32, Embedded C, FreeRTOS, UART, SPI, I2C, CAN, LIN, sensors, microcontroller memory, real-time systems, multitasking, mutexes, semaphores, and Proteus simulation. I have also studied robotics and autonomous-system concepts including ROS/ROS2, GNSS/GPS, GLONASS, IMUs, odometry, RISS, trilateration, and Kalman filtering.
+
+My graduation project involved an advanced embedded telematics and driver-assistance platform, combining my interests in embedded systems, autonomous systems, and intelligent technology.
+
+I also have knowledge of industrial automation and PLC programming, including ladder logic, AC/DC motors, motor drivers, circuit breakers, overload protection, soft starters, and industrial control systems. This engineering background gives me a strong foundation for applying AI to real-world industrial and physical systems.
+
+One of my main research interests is AI-driven predictive maintenance for rotating machinery using physics-based simulation and edge intelligence. I am interested in combining physics-based simulation, vibration analysis, fault detection, machine learning, and edge AI to create intelligent industrial monitoring and predictive-maintenance systems.
+
+I have also explored FastAPI, REST APIs, webhooks, WhatsApp automation, API integrations, and application development, and I want to become capable of taking an AI idea from concept all the way to a working production application.
+
+Overall, my background combines engineering + software + AI + physical systems. My long-term goal is to become a strong AI Engineer capable of building real-world AI systems and eventually creating scalable AI products and businesses.
